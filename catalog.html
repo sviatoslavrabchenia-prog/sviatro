@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог - TechNova</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header id="header"></header>
+<main class="container">
+<h1>Каталог товарів</h1>
+<div class="filters">
+  <input type="text" id="search" placeholder="Пошук за назвою">
+  <select id="category"><option value="">Усі категорії</option></select>
+  <select id="brand"><option value="">Усі виробники</option></select>
+  <input type="number" id="min" placeholder="Ціна від">
+  <input type="number" id="max" placeholder="Ціна до">
+  <select id="rating">
+    <option value="0">Будь-який рейтинг</option>
+    <option value="4">Від 4</option>
+    <option value="4.5">Від 4.5</option>
+  </select>
+  <select id="sort">
+    <option value="none">Без сортування</option>
+    <option value="price-asc">Ціна: від дешевих до дорогих</option>
+    <option value="price-desc">Ціна: від дорогих до дешевих</option>
+    <option value="name-asc">Назва: А-Я</option>
+    <option value="name-desc">Назва: Я-А</option>
+    <option value="rating">За рейтингом</option>
+    <option value="discount">За розміром знижки</option>
+  </select>
+  <label><input type="checkbox" id="stock"> Тільки в наявності</label>
+  <label><input type="checkbox" id="sale"> Тільки зі знижкою</label>
+  <button id="reset" class="btn btn-light">Скинути</button>
+</div>
+<p id="count" class="muted"></p>
+<div id="list" class="grid"></div>
+</main>
+<footer id="footer"></footer>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>
