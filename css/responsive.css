@@ -1,0 +1,11 @@
+@media (max-width: 800px) {
+  .container { padding: 12px; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .slider-btn { width: 32px; height: 32px; }
+}
+@media (max-width: 500px) {
+  .grid { grid-template-columns: 1fr; }
+  .bar { flex-direction: column; align-items: flex-start; }
+  nav a { display: inline-block; margin-bottom: 6px; }
+  .row { flex-direction: column; align-items: flex-start; }
+}
