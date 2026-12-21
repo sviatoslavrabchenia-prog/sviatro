@@ -25,3 +25,5 @@ HTML, CSS, JavaScript, Git, GitHub Pages, GitHub Actions.
 
 ## Посилання
 - Сайт: https://sviatoslavrabchenia-prog.github.io/sviatro/
+
+Автор: Святослав
